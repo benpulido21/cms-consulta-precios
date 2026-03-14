@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<psalm
+    name="Easy-ECC"
+    ensureOverrideAttribute="false"
+    useDocblockTypes="true"
+>
+    <projectFiles>
+        <directory name="src" />
+        <ignoreFiles>
+            <directory name="vendor" />
+        </ignoreFiles>
+    </projectFiles>
+
+    <issueHandlers>
+        <MissingDependency errorLevel="info" />
+        <PossiblyUnusedParam errorLevel="info" />
+        <UndefinedClass errorLevel="info" />
+        <UndefinedMethod errorLevel="info" />
+        <InvalidDocblock errorLevel="info" />
+        <PossiblyUnusedMethod errorLevel="info" />
+        <PropertyNotSetInConstructor errorLevel="suppress" />
+        <UnusedClass errorLevel="info" />
+    </issueHandlers>
+</psalm>
